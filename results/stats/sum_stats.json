@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-21",
-  "total_rounds": 1251,
+  "generated_at": "2026-11-28",
+  "total_rounds": 1252,
   "all_time": {
     "min_sum": 48,
     "min_sum_round": 312,
@@ -9,15 +9,15 @@
     "median": 138
   },
   "latest_round": {
-    "draw_no": 1251,
-    "sum": 165,
+    "draw_no": 1252,
+    "sum": 156,
     "numbers": [
-      14,
-      18,
+      9,
       19,
-      29,
-      40,
-      45
+      23,
+      28,
+      33,
+      44
     ],
     "range": "151~200"
   },
@@ -25,16 +25,16 @@
     {
       "label": "2개월",
       "round_count": 9,
-      "avg_sum": 145,
+      "avg_sum": 142,
       "top_range": "101~150",
       "top_range_count": 5,
       "prev_period_diff": {
         "range": "101~150",
-        "diff": -2
+        "diff": -1
       },
       "streak": {
         "range": "151~200",
-        "count": 1
+        "count": 2
       },
       "ranges": [
         {
@@ -70,6 +70,11 @@
       ],
       "recent_5": [
         {
+          "round": 1252,
+          "sum": 156,
+          "range": "151~200"
+        },
+        {
           "round": 1251,
           "sum": 165,
           "range": "151~200"
@@ -88,18 +93,13 @@
           "round": 1248,
           "sum": 177,
           "range": "151~200"
-        },
-        {
-          "round": 1247,
-          "sum": 152,
-          "range": "151~200"
         }
       ]
     },
     {
       "label": "6개월",
       "round_count": 26,
-      "avg_sum": 140,
+      "avg_sum": 142,
       "top_range": "101~150",
       "top_range_count": 17,
       "prev_period_diff": {
@@ -108,7 +108,7 @@
       },
       "streak": {
         "range": "151~200",
-        "count": 1
+        "count": 2
       },
       "ranges": [
         {
@@ -119,9 +119,9 @@
         },
         {
           "range": "51~100",
-          "count": 1,
-          "pct": 3.8,
-          "value": 0.0588
+          "count": 0,
+          "pct": 0.0,
+          "value": 0.0
         },
         {
           "range": "101~150",
@@ -131,9 +131,9 @@
         },
         {
           "range": "151~200",
-          "count": 8,
-          "pct": 30.8,
-          "value": 0.4706
+          "count": 9,
+          "pct": 34.6,
+          "value": 0.5294
         },
         {
           "range": "201~257",
@@ -143,6 +143,11 @@
         }
       ],
       "recent_5": [
+        {
+          "round": 1252,
+          "sum": 156,
+          "range": "151~200"
+        },
         {
           "round": 1251,
           "sum": 165,
@@ -162,27 +167,22 @@
           "round": 1248,
           "sum": 177,
           "range": "151~200"
-        },
-        {
-          "round": 1247,
-          "sum": 152,
-          "range": "151~200"
         }
       ]
     },
     {
       "label": "1년",
       "round_count": 52,
-      "avg_sum": 140,
+      "avg_sum": 141,
       "top_range": "101~150",
       "top_range_count": 30,
       "prev_period_diff": {
         "range": "101~150",
-        "diff": 3
+        "diff": 4
       },
       "streak": {
         "range": "151~200",
-        "count": 1
+        "count": 2
       },
       "ranges": [
         {
@@ -193,9 +193,9 @@
         },
         {
           "range": "51~100",
-          "count": 4,
-          "pct": 7.7,
-          "value": 0.1333
+          "count": 3,
+          "pct": 5.8,
+          "value": 0.1
         },
         {
           "range": "101~150",
@@ -205,9 +205,9 @@
         },
         {
           "range": "151~200",
-          "count": 18,
-          "pct": 34.6,
-          "value": 0.6
+          "count": 19,
+          "pct": 36.5,
+          "value": 0.6333
         },
         {
           "range": "201~257",
@@ -217,6 +217,11 @@
         }
       ],
       "recent_5": [
+        {
+          "round": 1252,
+          "sum": 156,
+          "range": "151~200"
+        },
         {
           "round": 1251,
           "sum": 165,
@@ -235,11 +240,6 @@
         {
           "round": 1248,
           "sum": 177,
-          "range": "151~200"
-        },
-        {
-          "round": 1247,
-          "sum": 152,
           "range": "151~200"
         }
       ]
@@ -252,11 +252,11 @@
       "top_range_count": 87,
       "prev_period_diff": {
         "range": "101~150",
-        "diff": 0
+        "diff": 1
       },
       "streak": {
         "range": "151~200",
-        "count": 1
+        "count": 2
       },
       "ranges": [
         {
@@ -292,6 +292,11 @@
       ],
       "recent_5": [
         {
+          "round": 1252,
+          "sum": 156,
+          "range": "151~200"
+        },
+        {
           "round": 1251,
           "sum": 165,
           "range": "151~200"
@@ -310,11 +315,6 @@
           "round": 1248,
           "sum": 177,
           "range": "151~200"
-        },
-        {
-          "round": 1247,
-          "sum": 152,
-          "range": "151~200"
         }
       ]
     },
@@ -323,14 +323,14 @@
       "round_count": 515,
       "avg_sum": 139,
       "top_range": "101~150",
-      "top_range_count": 289,
+      "top_range_count": 288,
       "prev_period_diff": {
         "range": "101~150",
-        "diff": 17
+        "diff": 15
       },
       "streak": {
         "range": "151~200",
-        "count": 1
+        "count": 2
       },
       "ranges": [
         {
@@ -343,28 +343,33 @@
           "range": "51~100",
           "count": 50,
           "pct": 9.7,
-          "value": 0.173
+          "value": 0.1736
         },
         {
           "range": "101~150",
-          "count": 289,
-          "pct": 56.1,
+          "count": 288,
+          "pct": 55.9,
           "value": 1.0
         },
         {
           "range": "151~200",
-          "count": 163,
-          "pct": 31.7,
-          "value": 0.564
+          "count": 164,
+          "pct": 31.8,
+          "value": 0.5694
         },
         {
           "range": "201~257",
           "count": 12,
           "pct": 2.3,
-          "value": 0.0415
+          "value": 0.0417
         }
       ],
       "recent_5": [
+        {
+          "round": 1252,
+          "sum": 156,
+          "range": "151~200"
+        },
         {
           "round": 1251,
           "sum": 165,
@@ -383,11 +388,6 @@
         {
           "round": 1248,
           "sum": 177,
-          "range": "151~200"
-        },
-        {
-          "round": 1247,
-          "sum": 152,
           "range": "151~200"
         }
       ]
