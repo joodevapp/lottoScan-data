@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-28",
-  "total_rounds": 1252,
+  "generated_at": "2026-12-05",
+  "total_rounds": 1253,
   "periods": [
     {
       "label": "2개월",
       "round_count": 9,
       "most_pattern": "홀2짝4",
-      "most_pattern_count": 4,
-      "avg_odd": 2.6,
-      "avg_even": 3.4,
+      "most_pattern_count": 3,
+      "avg_odd": 2.4,
+      "avg_even": 3.6,
       "prev_period_diff": {
         "pattern": "홀2짝4",
-        "diff": 0
+        "diff": -2
       },
       "streak": {
-        "pattern": "홀4짝2",
+        "pattern": "홀1짝5",
         "count": 1
       },
       "patterns": [
@@ -26,27 +26,27 @@
         },
         {
           "pattern": "홀1짝5",
-          "count": 1,
-          "pct": 11.1,
-          "value": 0.25
+          "count": 2,
+          "pct": 22.2,
+          "value": 0.6667
         },
         {
           "pattern": "홀2짝4",
-          "count": 4,
-          "pct": 44.4,
+          "count": 3,
+          "pct": 33.3,
           "value": 1.0
         },
         {
           "pattern": "홀3짝3",
           "count": 2,
           "pct": 22.2,
-          "value": 0.5
+          "value": 0.6667
         },
         {
           "pattern": "홀4짝2",
           "count": 2,
           "pct": 22.2,
-          "value": 0.5
+          "value": 0.6667
         },
         {
           "pattern": "홀5짝1",
@@ -63,6 +63,10 @@
       ],
       "recent_5": [
         {
+          "round": 1253,
+          "pattern": "홀1짝5"
+        },
+        {
           "round": 1252,
           "pattern": "홀4짝2"
         },
@@ -77,10 +81,6 @@
         {
           "round": 1249,
           "pattern": "홀3짝3"
-        },
-        {
-          "round": 1248,
-          "pattern": "홀1짝5"
         }
       ]
     },
@@ -88,15 +88,15 @@
       "label": "6개월",
       "round_count": 26,
       "most_pattern": "홀2짝4",
-      "most_pattern_count": 12,
+      "most_pattern_count": 11,
       "avg_odd": 2.7,
       "avg_even": 3.3,
       "prev_period_diff": {
         "pattern": "홀2짝4",
-        "diff": 8
+        "diff": 6
       },
       "streak": {
-        "pattern": "홀4짝2",
+        "pattern": "홀1짝5",
         "count": 1
       },
       "patterns": [
@@ -108,42 +108,46 @@
         },
         {
           "pattern": "홀1짝5",
-          "count": 2,
-          "pct": 7.7,
-          "value": 0.1667
+          "count": 3,
+          "pct": 11.5,
+          "value": 0.2727
         },
         {
           "pattern": "홀2짝4",
-          "count": 12,
-          "pct": 46.2,
+          "count": 11,
+          "pct": 42.3,
           "value": 1.0
         },
         {
           "pattern": "홀3짝3",
           "count": 6,
           "pct": 23.1,
-          "value": 0.5
+          "value": 0.5455
         },
         {
           "pattern": "홀4짝2",
           "count": 4,
           "pct": 15.4,
-          "value": 0.3333
+          "value": 0.3636
         },
         {
           "pattern": "홀5짝1",
           "count": 1,
           "pct": 3.8,
-          "value": 0.0833
+          "value": 0.0909
         },
         {
           "pattern": "홀6짝0",
           "count": 1,
           "pct": 3.8,
-          "value": 0.0833
+          "value": 0.0909
         }
       ],
       "recent_5": [
+        {
+          "round": 1253,
+          "pattern": "홀1짝5"
+        },
         {
           "round": 1252,
           "pattern": "홀4짝2"
@@ -159,26 +163,22 @@
         {
           "round": 1249,
           "pattern": "홀3짝3"
-        },
-        {
-          "round": 1248,
-          "pattern": "홀1짝5"
         }
       ]
     },
     {
       "label": "1년",
       "round_count": 52,
-      "most_pattern": "홀4짝2",
+      "most_pattern": "홀2짝4",
       "most_pattern_count": 16,
-      "avg_odd": 3.0,
-      "avg_even": 3.0,
+      "avg_odd": 2.9,
+      "avg_even": 3.1,
       "prev_period_diff": {
-        "pattern": "홀4짝2",
-        "diff": -3
+        "pattern": "홀2짝4",
+        "diff": 6
       },
       "streak": {
-        "pattern": "홀4짝2",
+        "pattern": "홀1짝5",
         "count": 1
       },
       "patterns": [
@@ -190,9 +190,9 @@
         },
         {
           "pattern": "홀1짝5",
-          "count": 5,
-          "pct": 9.6,
-          "value": 0.3125
+          "count": 6,
+          "pct": 11.5,
+          "value": 0.375
         },
         {
           "pattern": "홀2짝4",
@@ -208,9 +208,9 @@
         },
         {
           "pattern": "홀4짝2",
-          "count": 16,
-          "pct": 30.8,
-          "value": 1.0
+          "count": 15,
+          "pct": 28.8,
+          "value": 0.9375
         },
         {
           "pattern": "홀5짝1",
@@ -227,6 +227,10 @@
       ],
       "recent_5": [
         {
+          "round": 1253,
+          "pattern": "홀1짝5"
+        },
+        {
           "round": 1252,
           "pattern": "홀4짝2"
         },
@@ -241,10 +245,6 @@
         {
           "round": 1249,
           "pattern": "홀3짝3"
-        },
-        {
-          "round": 1248,
-          "pattern": "홀1짝5"
         }
       ]
     },
@@ -260,7 +260,7 @@
         "diff": 5
       },
       "streak": {
-        "pattern": "홀4짝2",
+        "pattern": "홀1짝5",
         "count": 1
       },
       "patterns": [
@@ -272,9 +272,9 @@
         },
         {
           "pattern": "홀1짝5",
-          "count": 9,
-          "pct": 5.8,
-          "value": 0.18
+          "count": 10,
+          "pct": 6.5,
+          "value": 0.2
         },
         {
           "pattern": "홀2짝4",
@@ -284,9 +284,9 @@
         },
         {
           "pattern": "홀3짝3",
-          "count": 37,
-          "pct": 23.9,
-          "value": 0.74
+          "count": 36,
+          "pct": 23.2,
+          "value": 0.72
         },
         {
           "pattern": "홀4짝2",
@@ -309,6 +309,10 @@
       ],
       "recent_5": [
         {
+          "round": 1253,
+          "pattern": "홀1짝5"
+        },
+        {
           "round": 1252,
           "pattern": "홀4짝2"
         },
@@ -323,10 +327,6 @@
         {
           "round": 1249,
           "pattern": "홀3짝3"
-        },
-        {
-          "round": 1248,
-          "pattern": "홀1짝5"
         }
       ]
     },
@@ -334,15 +334,15 @@
       "label": "10년",
       "round_count": 515,
       "most_pattern": "홀3짝3",
-      "most_pattern_count": 160,
+      "most_pattern_count": 159,
       "avg_odd": 3.0,
       "avg_even": 3.0,
       "prev_period_diff": {
         "pattern": "홀3짝3",
-        "diff": -14
+        "diff": -16
       },
       "streak": {
-        "pattern": "홀4짝2",
+        "pattern": "홀1짝5",
         "count": 1
       },
       "patterns": [
@@ -350,46 +350,50 @@
           "pattern": "홀0짝6",
           "count": 11,
           "pct": 2.1,
-          "value": 0.0688
+          "value": 0.0692
         },
         {
           "pattern": "홀1짝5",
-          "count": 37,
-          "pct": 7.2,
-          "value": 0.2313
+          "count": 38,
+          "pct": 7.4,
+          "value": 0.239
         },
         {
           "pattern": "홀2짝4",
           "count": 117,
           "pct": 22.7,
-          "value": 0.7312
+          "value": 0.7358
         },
         {
           "pattern": "홀3짝3",
-          "count": 160,
-          "pct": 31.1,
+          "count": 159,
+          "pct": 30.9,
           "value": 1.0
         },
         {
           "pattern": "홀4짝2",
           "count": 140,
           "pct": 27.2,
-          "value": 0.875
+          "value": 0.8805
         },
         {
           "pattern": "홀5짝1",
           "count": 45,
           "pct": 8.7,
-          "value": 0.2812
+          "value": 0.283
         },
         {
           "pattern": "홀6짝0",
           "count": 5,
           "pct": 1.0,
-          "value": 0.0312
+          "value": 0.0314
         }
       ],
       "recent_5": [
+        {
+          "round": 1253,
+          "pattern": "홀1짝5"
+        },
         {
           "round": 1252,
           "pattern": "홀4짝2"
@@ -405,10 +409,6 @@
         {
           "round": 1249,
           "pattern": "홀3짝3"
-        },
-        {
-          "round": 1248,
-          "pattern": "홀1짝5"
         }
       ]
     }
