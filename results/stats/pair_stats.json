@@ -1,33 +1,40 @@
 {
-  "generated_at": "2026-12-05",
-  "total_rounds": 1253,
+  "generated_at": "2026-12-12",
+  "total_rounds": 1254,
   "latest_round": {
-    "draw_no": 1253,
+    "draw_no": 1254,
     "pairs": [
       {
         "numbers": [
-          16,
-          41
+          36,
+          39
         ],
         "total_count": 26
       },
       {
         "numbers": [
-          6,
-          12
+          33,
+          36
         ],
-        "total_count": 23
+        "total_count": 24
       },
       {
         "numbers": [
-          6,
-          16
+          39,
+          41
         ],
         "total_count": 23
       }
     ]
   },
   "recent_5": [
+    {
+      "round": 1254,
+      "top_pair": [
+        36,
+        39
+      ]
+    },
     {
       "round": 1253,
       "top_pair": [
@@ -55,13 +62,6 @@
         1,
         28
       ]
-    },
-    {
-      "round": 1249,
-      "top_pair": [
-        2,
-        25
-      ]
     }
   ],
   "periods": [
@@ -74,7 +74,7 @@
       ],
       "top_pair_count": 3,
       "pairs_3plus_count": 1,
-      "top10_avg": 1.8,
+      "top10_avg": 1.7,
       "prev_period_diff": {
         "pair": [
           23,
@@ -95,15 +95,6 @@
         {
           "rank": 2,
           "numbers": [
-            5,
-            28
-          ],
-          "count": 2,
-          "pct": 22.2
-        },
-        {
-          "rank": 3,
-          "numbers": [
             16,
             27
           ],
@@ -111,7 +102,7 @@
           "pct": 22.2
         },
         {
-          "rank": 4,
+          "rank": 3,
           "numbers": [
             23,
             27
@@ -120,7 +111,7 @@
           "pct": 22.2
         },
         {
-          "rank": 5,
+          "rank": 4,
           "numbers": [
             27,
             28
@@ -129,7 +120,7 @@
           "pct": 22.2
         },
         {
-          "rank": 6,
+          "rank": 5,
           "numbers": [
             14,
             45
@@ -138,7 +129,7 @@
           "pct": 22.2
         },
         {
-          "rank": 7,
+          "rank": 6,
           "numbers": [
             18,
             27
@@ -147,10 +138,19 @@
           "pct": 22.2
         },
         {
+          "rank": 7,
+          "numbers": [
+            16,
+            22
+          ],
+          "count": 1,
+          "pct": 11.1
+        },
+        {
           "rank": 8,
           "numbers": [
-            4,
-            5
+            16,
+            23
           ],
           "count": 1,
           "pct": 11.1
@@ -158,8 +158,8 @@
         {
           "rank": 9,
           "numbers": [
-            4,
-            25
+            16,
+            24
           ],
           "count": 1,
           "pct": 11.1
@@ -167,7 +167,7 @@
         {
           "rank": 10,
           "numbers": [
-            4,
+            16,
             28
           ],
           "count": 1,
@@ -183,8 +183,8 @@
         38
       ],
       "top_pair_count": 6,
-      "pairs_3plus_count": 4,
-      "top10_avg": 2.7,
+      "pairs_3plus_count": 5,
+      "top10_avg": 2.8,
       "prev_period_diff": {
         "pair": [
           18,
@@ -223,8 +223,8 @@
         {
           "rank": 4,
           "numbers": [
-            23,
-            28
+            24,
+            43
           ],
           "count": 3,
           "pct": 11.5
@@ -232,32 +232,14 @@
         {
           "rank": 5,
           "numbers": [
-            24,
-            44
+            23,
+            28
           ],
-          "count": 2,
-          "pct": 7.7
+          "count": 3,
+          "pct": 11.5
         },
         {
           "rank": 6,
-          "numbers": [
-            31,
-            35
-          ],
-          "count": 2,
-          "pct": 7.7
-        },
-        {
-          "rank": 7,
-          "numbers": [
-            31,
-            44
-          ],
-          "count": 2,
-          "pct": 7.7
-        },
-        {
-          "rank": 8,
           "numbers": [
             12,
             29
@@ -266,7 +248,7 @@
           "pct": 7.7
         },
         {
-          "rank": 9,
+          "rank": 7,
           "numbers": [
             12,
             34
@@ -275,9 +257,27 @@
           "pct": 7.7
         },
         {
-          "rank": 10,
+          "rank": 8,
           "numbers": [
             13,
+            34
+          ],
+          "count": 2,
+          "pct": 7.7
+        },
+        {
+          "rank": 9,
+          "numbers": [
+            13,
+            42
+          ],
+          "count": 2,
+          "pct": 7.7
+        },
+        {
+          "rank": 10,
+          "numbers": [
+            29,
             34
           ],
           "count": 2,
@@ -360,15 +360,6 @@
         {
           "rank": 7,
           "numbers": [
-            37,
-            40
-          ],
-          "count": 3,
-          "pct": 5.8
-        },
-        {
-          "rank": 8,
-          "numbers": [
             18,
             29
           ],
@@ -376,7 +367,7 @@
           "pct": 5.8
         },
         {
-          "rank": 9,
+          "rank": 8,
           "numbers": [
             8,
             31
@@ -385,9 +376,18 @@
           "pct": 5.8
         },
         {
-          "rank": 10,
+          "rank": 9,
           "numbers": [
             16,
+            31
+          ],
+          "count": 3,
+          "pct": 5.8
+        },
+        {
+          "rank": 10,
+          "numbers": [
+            4,
             31
           ],
           "count": 3,
@@ -403,7 +403,7 @@
         38
       ],
       "top_pair_count": 11,
-      "pairs_3plus_count": 411,
+      "pairs_3plus_count": 412,
       "top10_avg": 7.6,
       "prev_period_diff": {
         "pair": [

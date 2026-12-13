@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05",
-  "total_rounds": 1253,
+  "generated_at": "2026-12-12",
+  "total_rounds": 1254,
   "periods": [
     {
       "label": "2개월",
@@ -10,10 +10,6 @@
       "top6": [
         {
           "number": 16,
-          "count": 4
-        },
-        {
-          "number": 28,
           "count": 4
         },
         {
@@ -29,13 +25,21 @@
           "count": 3
         },
         {
-          "number": 42,
+          "number": 28,
           "count": 3
+        },
+        {
+          "number": 14,
+          "count": 2
         }
       ],
       "bottom6": [
         {
           "number": 3,
+          "count": 0
+        },
+        {
+          "number": 4,
           "count": 0
         },
         {
@@ -53,15 +57,11 @@
         {
           "number": 15,
           "count": 0
-        },
-        {
-          "number": 17,
-          "count": 0
         }
       ],
       "prev_period_diff": {
-        "number": 28,
-        "diff": 4
+        "number": 16,
+        "diff": 2
       },
       "stats": [
         {
@@ -81,13 +81,13 @@
         },
         {
           "number": 4,
-          "count": 1,
-          "value": 0.25
+          "count": 0,
+          "value": 0.0
         },
         {
           "number": 5,
-          "count": 2,
-          "value": 0.5
+          "count": 1,
+          "value": 0.25
         },
         {
           "number": 6,
@@ -181,13 +181,13 @@
         },
         {
           "number": 24,
-          "count": 1,
-          "value": 0.25
+          "count": 2,
+          "value": 0.5
         },
         {
           "number": 25,
-          "count": 2,
-          "value": 0.5
+          "count": 1,
+          "value": 0.25
         },
         {
           "number": 26,
@@ -201,8 +201,8 @@
         },
         {
           "number": 28,
-          "count": 4,
-          "value": 1.0
+          "count": 3,
+          "value": 0.75
         },
         {
           "number": 29,
@@ -221,13 +221,13 @@
         },
         {
           "number": 32,
-          "count": 2,
-          "value": 0.5
+          "count": 1,
+          "value": 0.25
         },
         {
           "number": 33,
-          "count": 1,
-          "value": 0.25
+          "count": 2,
+          "value": 0.5
         },
         {
           "number": 34,
@@ -241,8 +241,8 @@
         },
         {
           "number": 36,
-          "count": 1,
-          "value": 0.25
+          "count": 2,
+          "value": 0.5
         },
         {
           "number": 37,
@@ -256,8 +256,8 @@
         },
         {
           "number": 39,
-          "count": 0,
-          "value": 0.0
+          "count": 1,
+          "value": 0.25
         },
         {
           "number": 40,
@@ -266,18 +266,18 @@
         },
         {
           "number": 41,
-          "count": 1,
-          "value": 0.25
+          "count": 2,
+          "value": 0.5
         },
         {
           "number": 42,
-          "count": 3,
-          "value": 0.75
+          "count": 2,
+          "value": 0.5
         },
         {
           "number": 43,
-          "count": 0,
-          "value": 0.0
+          "count": 1,
+          "value": 0.25
         },
         {
           "number": 44,
@@ -297,11 +297,6 @@
           "value": 1.0
         },
         {
-          "number": 28,
-          "count": 4,
-          "value": 1.0
-        },
-        {
           "number": 18,
           "count": 3,
           "value": 0.75
@@ -317,14 +312,9 @@
           "value": 0.75
         },
         {
-          "number": 42,
+          "number": 28,
           "count": 3,
           "value": 0.75
-        },
-        {
-          "number": 5,
-          "count": 2,
-          "value": 0.5
         },
         {
           "number": 14,
@@ -342,12 +332,27 @@
           "value": 0.5
         },
         {
-          "number": 25,
+          "number": 24,
           "count": 2,
           "value": 0.5
         },
         {
-          "number": 32,
+          "number": 33,
+          "count": 2,
+          "value": 0.5
+        },
+        {
+          "number": 36,
+          "count": 2,
+          "value": 0.5
+        },
+        {
+          "number": 41,
+          "count": 2,
+          "value": 0.5
+        },
+        {
+          "number": 42,
           "count": 2,
           "value": 0.5
         },
@@ -367,7 +372,7 @@
           "value": 0.25
         },
         {
-          "number": 4,
+          "number": 5,
           "count": 1,
           "value": 0.25
         },
@@ -407,7 +412,7 @@
           "value": 0.25
         },
         {
-          "number": 24,
+          "number": 25,
           "count": 1,
           "value": 0.25
         },
@@ -417,7 +422,7 @@
           "value": 0.25
         },
         {
-          "number": 33,
+          "number": 32,
           "count": 1,
           "value": 0.25
         },
@@ -432,12 +437,12 @@
           "value": 0.25
         },
         {
-          "number": 36,
+          "number": 38,
           "count": 1,
           "value": 0.25
         },
         {
-          "number": 38,
+          "number": 39,
           "count": 1,
           "value": 0.25
         },
@@ -447,7 +452,7 @@
           "value": 0.25
         },
         {
-          "number": 41,
+          "number": 43,
           "count": 1,
           "value": 0.25
         },
@@ -458,6 +463,11 @@
         },
         {
           "number": 3,
+          "count": 0,
+          "value": 0.0
+        },
+        {
+          "number": 4,
           "count": 0,
           "value": 0.0
         },
@@ -503,16 +513,6 @@
         },
         {
           "number": 37,
-          "count": 0,
-          "value": 0.0
-        },
-        {
-          "number": 39,
-          "count": 0,
-          "value": 0.0
-        },
-        {
-          "number": 43,
           "count": 0,
           "value": 0.0
         }
@@ -555,6 +555,10 @@
           "count": 0
         },
         {
+          "number": 30,
+          "count": 0
+        },
+        {
           "number": 3,
           "count": 1
         },
@@ -563,15 +567,11 @@
           "count": 1
         },
         {
-          "number": 30,
-          "count": 1
-        },
-        {
-          "number": 39,
-          "count": 1
-        },
-        {
           "number": 5,
+          "count": 2
+        },
+        {
+          "number": 6,
           "count": 2
         }
       ],
@@ -722,18 +722,18 @@
         },
         {
           "number": 29,
-          "count": 4,
-          "value": 0.5
+          "count": 3,
+          "value": 0.375
         },
         {
           "number": 30,
-          "count": 1,
-          "value": 0.125
+          "count": 0,
+          "value": 0.0
         },
         {
           "number": 31,
-          "count": 5,
-          "value": 0.625
+          "count": 4,
+          "value": 0.5
         },
         {
           "number": 32,
@@ -742,8 +742,8 @@
         },
         {
           "number": 33,
-          "count": 2,
-          "value": 0.25
+          "count": 3,
+          "value": 0.375
         },
         {
           "number": 34,
@@ -752,13 +752,13 @@
         },
         {
           "number": 35,
-          "count": 3,
-          "value": 0.375
+          "count": 2,
+          "value": 0.25
         },
         {
           "number": 36,
-          "count": 3,
-          "value": 0.375
+          "count": 4,
+          "value": 0.5
         },
         {
           "number": 37,
@@ -772,8 +772,8 @@
         },
         {
           "number": 39,
-          "count": 1,
-          "value": 0.125
+          "count": 2,
+          "value": 0.25
         },
         {
           "number": 40,
@@ -782,8 +782,8 @@
         },
         {
           "number": 41,
-          "count": 2,
-          "value": 0.25
+          "count": 3,
+          "value": 0.375
         },
         {
           "number": 42,
@@ -792,13 +792,13 @@
         },
         {
           "number": 43,
-          "count": 4,
-          "value": 0.5
+          "count": 5,
+          "value": 0.625
         },
         {
           "number": 44,
-          "count": 4,
-          "value": 0.5
+          "count": 3,
+          "value": 0.375
         },
         {
           "number": 45,
@@ -858,12 +858,12 @@
           "value": 0.625
         },
         {
-          "number": 31,
+          "number": 34,
           "count": 5,
           "value": 0.625
         },
         {
-          "number": 34,
+          "number": 43,
           "count": 5,
           "value": 0.625
         },
@@ -888,7 +888,7 @@
           "value": 0.5
         },
         {
-          "number": 29,
+          "number": 31,
           "count": 4,
           "value": 0.5
         },
@@ -898,12 +898,7 @@
           "value": 0.5
         },
         {
-          "number": 43,
-          "count": 4,
-          "value": 0.5
-        },
-        {
-          "number": 44,
+          "number": 36,
           "count": 4,
           "value": 0.5
         },
@@ -948,12 +943,12 @@
           "value": 0.375
         },
         {
-          "number": 35,
+          "number": 29,
           "count": 3,
           "value": 0.375
         },
         {
-          "number": 36,
+          "number": 33,
           "count": 3,
           "value": 0.375
         },
@@ -964,6 +959,16 @@
         },
         {
           "number": 40,
+          "count": 3,
+          "value": 0.375
+        },
+        {
+          "number": 41,
+          "count": 3,
+          "value": 0.375
+        },
+        {
+          "number": 44,
           "count": 3,
           "value": 0.375
         },
@@ -993,12 +998,12 @@
           "value": 0.25
         },
         {
-          "number": 33,
+          "number": 35,
           "count": 2,
           "value": 0.25
         },
         {
-          "number": 41,
+          "number": 39,
           "count": 2,
           "value": 0.25
         },
@@ -1018,17 +1023,12 @@
           "value": 0.125
         },
         {
-          "number": 30,
-          "count": 1,
-          "value": 0.125
-        },
-        {
-          "number": 39,
-          "count": 1,
-          "value": 0.125
-        },
-        {
           "number": 17,
+          "count": 0,
+          "value": 0.0
+        },
+        {
+          "number": 30,
           "count": 0,
           "value": 0.0
         }
@@ -1067,7 +1067,19 @@
       ],
       "bottom6": [
         {
+          "number": 5,
+          "count": 4
+        },
+        {
           "number": 7,
+          "count": 4
+        },
+        {
+          "number": 12,
+          "count": 4
+        },
+        {
+          "number": 21,
           "count": 4
         },
         {
@@ -1075,20 +1087,8 @@
           "count": 4
         },
         {
-          "number": 3,
-          "count": 5
-        },
-        {
-          "number": 5,
-          "count": 5
-        },
-        {
-          "number": 12,
-          "count": 5
-        },
-        {
-          "number": 14,
-          "count": 5
+          "number": 37,
+          "count": 4
         }
       ],
       "prev_period_diff": {
@@ -1118,8 +1118,8 @@
         },
         {
           "number": 5,
-          "count": 5,
-          "value": 0.4167
+          "count": 4,
+          "value": 0.3333
         },
         {
           "number": 6,
@@ -1153,8 +1153,8 @@
         },
         {
           "number": 12,
-          "count": 5,
-          "value": 0.4167
+          "count": 4,
+          "value": 0.3333
         },
         {
           "number": 13,
@@ -1198,8 +1198,8 @@
         },
         {
           "number": 21,
-          "count": 5,
-          "value": 0.4167
+          "count": 4,
+          "value": 0.3333
         },
         {
           "number": 22,
@@ -1213,8 +1213,8 @@
         },
         {
           "number": 24,
-          "count": 7,
-          "value": 0.5833
+          "count": 8,
+          "value": 0.6667
         },
         {
           "number": 25,
@@ -1273,13 +1273,13 @@
         },
         {
           "number": 36,
-          "count": 6,
-          "value": 0.5
+          "count": 7,
+          "value": 0.5833
         },
         {
           "number": 37,
-          "count": 5,
-          "value": 0.4167
+          "count": 4,
+          "value": 0.3333
         },
         {
           "number": 38,
@@ -1288,18 +1288,18 @@
         },
         {
           "number": 39,
-          "count": 5,
-          "value": 0.4167
+          "count": 6,
+          "value": 0.5
         },
         {
           "number": 40,
-          "count": 5,
-          "value": 0.4167
+          "count": 4,
+          "value": 0.3333
         },
         {
           "number": 41,
-          "count": 7,
-          "value": 0.5833
+          "count": 8,
+          "value": 0.6667
         },
         {
           "number": 42,
@@ -1308,8 +1308,8 @@
         },
         {
           "number": 43,
-          "count": 5,
-          "value": 0.4167
+          "count": 6,
+          "value": 0.5
         },
         {
           "number": 44,
@@ -1394,17 +1394,22 @@
           "value": 0.6667
         },
         {
+          "number": 24,
+          "count": 8,
+          "value": 0.6667
+        },
+        {
+          "number": 41,
+          "count": 8,
+          "value": 0.6667
+        },
+        {
           "number": 2,
           "count": 7,
           "value": 0.5833
         },
         {
           "number": 20,
-          "count": 7,
-          "value": 0.5833
-        },
-        {
-          "number": 24,
           "count": 7,
           "value": 0.5833
         },
@@ -1424,7 +1429,7 @@
           "value": 0.5833
         },
         {
-          "number": 41,
+          "number": 36,
           "count": 7,
           "value": 0.5833
         },
@@ -1474,22 +1479,17 @@
           "value": 0.5
         },
         {
-          "number": 36,
+          "number": 39,
+          "count": 6,
+          "value": 0.5
+        },
+        {
+          "number": 43,
           "count": 6,
           "value": 0.5
         },
         {
           "number": 3,
-          "count": 5,
-          "value": 0.4167
-        },
-        {
-          "number": 5,
-          "count": 5,
-          "value": 0.4167
-        },
-        {
-          "number": 12,
           "count": 5,
           "value": 0.4167
         },
@@ -1504,11 +1504,6 @@
           "value": 0.4167
         },
         {
-          "number": 21,
-          "count": 5,
-          "value": 0.4167
-        },
-        {
           "number": 30,
           "count": 5,
           "value": 0.4167
@@ -1519,24 +1514,9 @@
           "value": 0.4167
         },
         {
-          "number": 37,
-          "count": 5,
-          "value": 0.4167
-        },
-        {
-          "number": 39,
-          "count": 5,
-          "value": 0.4167
-        },
-        {
-          "number": 40,
-          "count": 5,
-          "value": 0.4167
-        },
-        {
-          "number": 43,
-          "count": 5,
-          "value": 0.4167
+          "number": 5,
+          "count": 4,
+          "value": 0.3333
         },
         {
           "number": 7,
@@ -1544,7 +1524,27 @@
           "value": 0.3333
         },
         {
+          "number": 12,
+          "count": 4,
+          "value": 0.3333
+        },
+        {
+          "number": 21,
+          "count": 4,
+          "value": 0.3333
+        },
+        {
           "number": 26,
+          "count": 4,
+          "value": 0.3333
+        },
+        {
+          "number": 37,
+          "count": 4,
+          "value": 0.3333
+        },
+        {
+          "number": 40,
           "count": 4,
           "value": 0.3333
         }
@@ -1566,11 +1566,11 @@
         },
         {
           "number": 38,
-          "count": 29
+          "count": 28
         },
         {
           "number": 28,
-          "count": 28
+          "count": 27
         },
         {
           "number": 19,
@@ -1624,8 +1624,8 @@
         },
         {
           "number": 3,
-          "count": 25,
-          "value": 0.8333
+          "count": 24,
+          "value": 0.8
         },
         {
           "number": 4,
@@ -1709,8 +1709,8 @@
         },
         {
           "number": 20,
-          "count": 21,
-          "value": 0.7
+          "count": 20,
+          "value": 0.6667
         },
         {
           "number": 21,
@@ -1729,8 +1729,8 @@
         },
         {
           "number": 24,
-          "count": 21,
-          "value": 0.7
+          "count": 22,
+          "value": 0.7333
         },
         {
           "number": 25,
@@ -1749,8 +1749,8 @@
         },
         {
           "number": 28,
-          "count": 28,
-          "value": 0.9333
+          "count": 27,
+          "value": 0.9
         },
         {
           "number": 29,
@@ -1774,8 +1774,8 @@
         },
         {
           "number": 33,
-          "count": 22,
-          "value": 0.7333
+          "count": 23,
+          "value": 0.7667
         },
         {
           "number": 34,
@@ -1789,8 +1789,8 @@
         },
         {
           "number": 36,
-          "count": 19,
-          "value": 0.6333
+          "count": 20,
+          "value": 0.6667
         },
         {
           "number": 37,
@@ -1799,23 +1799,23 @@
         },
         {
           "number": 38,
-          "count": 29,
-          "value": 0.9667
+          "count": 28,
+          "value": 0.9333
         },
         {
           "number": 39,
-          "count": 17,
-          "value": 0.5667
+          "count": 18,
+          "value": 0.6
         },
         {
           "number": 40,
-          "count": 21,
-          "value": 0.7
+          "count": 20,
+          "value": 0.6667
         },
         {
           "number": 41,
-          "count": 17,
-          "value": 0.5667
+          "count": 18,
+          "value": 0.6
         },
         {
           "number": 42,
@@ -1851,13 +1851,13 @@
         },
         {
           "number": 38,
-          "count": 29,
-          "value": 0.9667
+          "count": 28,
+          "value": 0.9333
         },
         {
           "number": 28,
-          "count": 28,
-          "value": 0.9333
+          "count": 27,
+          "value": 0.9
         },
         {
           "number": 19,
@@ -1870,14 +1870,14 @@
           "value": 0.8667
         },
         {
-          "number": 3,
+          "number": 31,
           "count": 25,
           "value": 0.8333
         },
         {
-          "number": 31,
-          "count": 25,
-          "value": 0.8333
+          "number": 3,
+          "count": 24,
+          "value": 0.8
         },
         {
           "number": 6,
@@ -1900,6 +1900,11 @@
           "value": 0.7667
         },
         {
+          "number": 33,
+          "count": 23,
+          "value": 0.7667
+        },
+        {
           "number": 37,
           "count": 23,
           "value": 0.7667
@@ -1910,7 +1915,7 @@
           "value": 0.7333
         },
         {
-          "number": 33,
+          "number": 24,
           "count": 22,
           "value": 0.7333
         },
@@ -1920,22 +1925,7 @@
           "value": 0.7
         },
         {
-          "number": 20,
-          "count": 21,
-          "value": 0.7
-        },
-        {
-          "number": 24,
-          "count": 21,
-          "value": 0.7
-        },
-        {
           "number": 34,
-          "count": 21,
-          "value": 0.7
-        },
-        {
-          "number": 40,
           "count": 21,
           "value": 0.7
         },
@@ -1955,7 +1945,22 @@
           "value": 0.6667
         },
         {
+          "number": 20,
+          "count": 20,
+          "value": 0.6667
+        },
+        {
           "number": 29,
+          "count": 20,
+          "value": 0.6667
+        },
+        {
+          "number": 36,
+          "count": 20,
+          "value": 0.6667
+        },
+        {
+          "number": 40,
           "count": 20,
           "value": 0.6667
         },
@@ -1985,11 +1990,6 @@
           "value": 0.6333
         },
         {
-          "number": 36,
-          "count": 19,
-          "value": 0.6333
-        },
-        {
           "number": 8,
           "count": 18,
           "value": 0.6
@@ -2001,6 +2001,16 @@
         },
         {
           "number": 25,
+          "count": 18,
+          "value": 0.6
+        },
+        {
+          "number": 39,
+          "count": 18,
+          "value": 0.6
+        },
+        {
+          "number": 41,
           "count": 18,
           "value": 0.6
         },
@@ -2021,16 +2031,6 @@
         },
         {
           "number": 23,
-          "count": 17,
-          "value": 0.5667
-        },
-        {
-          "number": 39,
-          "count": 17,
-          "value": 0.5667
-        },
-        {
-          "number": 41,
           "count": 17,
           "value": 0.5667
         },
@@ -2160,8 +2160,8 @@
         },
         {
           "number": 7,
-          "count": 70,
-          "value": 0.8046
+          "count": 69,
+          "value": 0.7931
         },
         {
           "number": 8,
@@ -2235,8 +2235,8 @@
         },
         {
           "number": 22,
-          "count": 66,
-          "value": 0.7586
+          "count": 65,
+          "value": 0.7471
         },
         {
           "number": 23,
@@ -2245,8 +2245,8 @@
         },
         {
           "number": 24,
-          "count": 72,
-          "value": 0.8276
+          "count": 73,
+          "value": 0.8391
         },
         {
           "number": 25,
@@ -2270,8 +2270,8 @@
         },
         {
           "number": 29,
-          "count": 66,
-          "value": 0.7586
+          "count": 65,
+          "value": 0.7471
         },
         {
           "number": 30,
@@ -2295,18 +2295,18 @@
         },
         {
           "number": 34,
-          "count": 75,
-          "value": 0.8621
+          "count": 74,
+          "value": 0.8506
         },
         {
           "number": 35,
-          "count": 71,
-          "value": 0.8161
+          "count": 70,
+          "value": 0.8046
         },
         {
           "number": 36,
-          "count": 70,
-          "value": 0.8046
+          "count": 71,
+          "value": 0.8161
         },
         {
           "number": 37,
@@ -2320,8 +2320,8 @@
         },
         {
           "number": 39,
-          "count": 69,
-          "value": 0.7931
+          "count": 70,
+          "value": 0.8046
         },
         {
           "number": 40,
@@ -2330,8 +2330,8 @@
         },
         {
           "number": 41,
-          "count": 63,
-          "value": 0.7241
+          "count": 64,
+          "value": 0.7356
         },
         {
           "number": 42,
@@ -2340,8 +2340,8 @@
         },
         {
           "number": 43,
-          "count": 65,
-          "value": 0.7471
+          "count": 66,
+          "value": 0.7586
         },
         {
           "number": 44,
@@ -2411,24 +2411,24 @@
           "value": 0.8621
         },
         {
-          "number": 34,
-          "count": 75,
-          "value": 0.8621
-        },
-        {
           "number": 33,
           "count": 74,
           "value": 0.8506
         },
         {
-          "number": 31,
+          "number": 34,
+          "count": 74,
+          "value": 0.8506
+        },
+        {
+          "number": 24,
           "count": 73,
           "value": 0.8391
         },
         {
-          "number": 24,
-          "count": 72,
-          "value": 0.8276
+          "number": 31,
+          "count": 73,
+          "value": 0.8391
         },
         {
           "number": 42,
@@ -2441,14 +2441,9 @@
           "value": 0.8161
         },
         {
-          "number": 35,
+          "number": 36,
           "count": 71,
           "value": 0.8161
-        },
-        {
-          "number": 7,
-          "count": 70,
-          "value": 0.8046
         },
         {
           "number": 15,
@@ -2456,17 +2451,22 @@
           "value": 0.8046
         },
         {
-          "number": 36,
+          "number": 35,
           "count": 70,
           "value": 0.8046
         },
         {
-          "number": 14,
+          "number": 39,
+          "count": 70,
+          "value": 0.8046
+        },
+        {
+          "number": 7,
           "count": 69,
           "value": 0.7931
         },
         {
-          "number": 39,
+          "number": 14,
           "count": 69,
           "value": 0.7931
         },
@@ -2491,22 +2491,22 @@
           "value": 0.7586
         },
         {
-          "number": 22,
-          "count": 66,
-          "value": 0.7586
-        },
-        {
           "number": 26,
           "count": 66,
           "value": 0.7586
         },
         {
-          "number": 29,
+          "number": 43,
           "count": 66,
           "value": 0.7586
         },
         {
-          "number": 43,
+          "number": 22,
+          "count": 65,
+          "value": 0.7471
+        },
+        {
+          "number": 29,
           "count": 65,
           "value": 0.7471
         },
@@ -2521,17 +2521,17 @@
           "value": 0.7356
         },
         {
+          "number": 41,
+          "count": 64,
+          "value": 0.7356
+        },
+        {
           "number": 1,
           "count": 63,
           "value": 0.7241
         },
         {
           "number": 10,
-          "count": 63,
-          "value": 0.7241
-        },
-        {
-          "number": 41,
           "count": 63,
           "value": 0.7241
         },

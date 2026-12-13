@@ -4994,70 +4994,70 @@
   },
   "12": {
     "has_data": true,
-    "total_draws": 41,
-    "latest_draw_no": 1241,
+    "total_draws": 42,
+    "latest_draw_no": 1254,
     "top6": [
       {
         "number": 6,
         "count": 11,
-        "pct": 26.8
+        "pct": 26.2
       },
       {
         "number": 17,
         "count": 10,
-        "pct": 24.4
+        "pct": 23.8
       },
       {
         "number": 40,
         "count": 10,
-        "pct": 24.4
+        "pct": 23.8
       },
       {
         "number": 14,
         "count": 9,
-        "pct": 22.0
+        "pct": 21.4
+      },
+      {
+        "number": 24,
+        "count": 9,
+        "pct": 21.4
       },
       {
         "number": 37,
         "count": 9,
-        "pct": 22.0
-      },
-      {
-        "number": 11,
-        "count": 8,
-        "pct": 19.5
+        "pct": 21.4
       }
     ],
     "bottom6": [
       {
         "number": 4,
         "count": 2,
-        "pct": 4.9
+        "pct": 4.8
       },
       {
         "number": 27,
         "count": 2,
-        "pct": 4.9
+        "pct": 4.8
       },
       {
         "number": 2,
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "number": 22,
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "number": 29,
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "number": 32,
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       }
     ],
     "odd_stats": [
@@ -5066,35 +5066,35 @@
         "odd": 3,
         "even": 3,
         "count": 14,
-        "pct": 34.1
+        "pct": 33.3
       },
       {
         "pattern": "2:4",
         "odd": 2,
         "even": 4,
         "count": 10,
-        "pct": 24.4
+        "pct": 23.8
+      },
+      {
+        "pattern": "4:2",
+        "odd": 4,
+        "even": 2,
+        "count": 7,
+        "pct": 16.7
       },
       {
         "pattern": "5:1",
         "odd": 5,
         "even": 1,
         "count": 6,
-        "pct": 14.6
-      },
-      {
-        "pattern": "4:2",
-        "odd": 4,
-        "even": 2,
-        "count": 6,
-        "pct": 14.6
+        "pct": 14.3
       },
       {
         "pattern": "1:5",
         "odd": 1,
         "even": 5,
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
         "pattern": "6:0",
@@ -5110,111 +5110,118 @@
         "low": 3,
         "high": 3,
         "count": 13,
-        "pct": 31.7
+        "pct": 31.0
       },
       {
         "pattern": "2:4",
         "low": 2,
         "high": 4,
         "count": 12,
-        "pct": 29.3
+        "pct": 28.6
       },
       {
         "pattern": "4:2",
         "low": 4,
         "high": 2,
         "count": 9,
-        "pct": 22.0
+        "pct": 21.4
       },
       {
         "pattern": "1:5",
         "low": 1,
         "high": 5,
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "pattern": "6:0",
         "low": 6,
         "high": 0,
         "count": 2,
-        "pct": 4.9
+        "pct": 4.8
       },
       {
         "pattern": "5:1",
         "low": 5,
         "high": 1,
         "count": 2,
-        "pct": 4.9
+        "pct": 4.8
+      },
+      {
+        "pattern": "0:6",
+        "low": 0,
+        "high": 6,
+        "count": 1,
+        "pct": 2.4
       }
     ],
     "range_stats": [
       {
         "range": "1~9",
         "count": 47,
-        "pct": 19.1
+        "pct": 18.7
       },
       {
         "range": "10~19",
         "count": 59,
-        "pct": 24.0
+        "pct": 23.4
       },
       {
         "range": "20~29",
-        "count": 46,
+        "count": 47,
         "pct": 18.7
       },
       {
         "range": "30~39",
-        "count": 39,
-        "pct": 15.9
+        "count": 41,
+        "pct": 16.3
       },
       {
         "range": "40~45",
-        "count": 55,
-        "pct": 22.4
+        "count": 58,
+        "pct": 23.0
       }
     ],
-    "avg_sum": 136.7,
+    "avg_sum": 138.6,
     "sum_stats": [
       {
         "range": "1~80",
         "count": 3,
-        "pct": 7.3,
-        "value": 0.073
+        "pct": 7.1,
+        "value": 0.071
       },
       {
         "range": "81~100",
         "count": 2,
-        "pct": 4.9,
-        "value": 0.049
+        "pct": 4.8,
+        "value": 0.048
       },
       {
         "range": "101~120",
         "count": 8,
-        "pct": 19.5,
-        "value": 0.195
+        "pct": 19.0,
+        "value": 0.19
       },
       {
         "range": "121~140",
         "count": 9,
-        "pct": 22.0,
-        "value": 0.22
+        "pct": 21.4,
+        "value": 0.214
       },
       {
         "range": "141~160",
         "count": 9,
-        "pct": 22.0,
-        "value": 0.22
+        "pct": 21.4,
+        "value": 0.214
       },
       {
         "range": "161~175",
-        "count": 10,
-        "pct": 24.4,
-        "value": 0.244
+        "count": 11,
+        "pct": 26.2,
+        "value": 0.262
       }
     ],
-    "avg_tens_sum": 11.0,
+    "avg_tens_sum": 11.2,
     "avg_units_sum": 26.2,
     "avg_ac": 7.8,
     "ac_stats": [
@@ -5245,8 +5252,8 @@
       {
         "ac": 6,
         "count": 5,
-        "pct": 12.2,
-        "value": 0.122
+        "pct": 11.9,
+        "value": 0.119
       },
       {
         "ac": 7,
@@ -5256,84 +5263,84 @@
       },
       {
         "ac": 8,
-        "count": 14,
-        "pct": 34.1,
-        "value": 0.341
+        "count": 15,
+        "pct": 35.7,
+        "value": 0.357
       },
       {
         "ac": 9,
         "count": 12,
-        "pct": 29.3,
-        "value": 0.293
+        "pct": 28.6,
+        "value": 0.286
       },
       {
         "ac": 10,
         "count": 5,
-        "pct": 12.2,
-        "value": 0.122
+        "pct": 11.9,
+        "value": 0.119
       }
     ],
     "prime_stats": [
       {
         "count": 0,
         "draws": 3,
-        "pct": 7.3,
-        "value": 0.073
+        "pct": 7.1,
+        "value": 0.071
       },
       {
         "count": 1,
         "draws": 12,
-        "pct": 29.3,
-        "value": 0.293
+        "pct": 28.6,
+        "value": 0.286
       },
       {
         "count": 2,
-        "draws": 15,
-        "pct": 36.6,
-        "value": 0.366
+        "draws": 16,
+        "pct": 38.1,
+        "value": 0.381
       },
       {
         "count": 3,
         "draws": 7,
-        "pct": 17.1,
-        "value": 0.171
+        "pct": 16.7,
+        "value": 0.167
       },
       {
         "count": 4,
         "draws": 4,
-        "pct": 9.8,
-        "value": 0.098
+        "pct": 9.5,
+        "value": 0.095
       }
     ],
     "color_stats": [
       {
         "color": "노랑(1~10)",
         "total": 54,
-        "avg": 1.32
+        "avg": 1.29
       },
       {
         "color": "파랑(11~20)",
         "total": 63,
-        "avg": 1.54
+        "avg": 1.5
       },
       {
         "color": "빨강(21~30)",
-        "total": 46,
+        "total": 47,
         "avg": 1.12
       },
       {
         "color": "회색(31~40)",
-        "total": 60,
-        "avg": 1.46
+        "total": 63,
+        "avg": 1.5
       },
       {
         "color": "초록(41~45)",
-        "total": 23,
-        "avg": 0.56
+        "total": 25,
+        "avg": 0.6
       }
     ],
-    "avg_max_gap": 14.0,
-    "consecutive_pct": 65.9,
+    "avg_max_gap": 13.9,
+    "consecutive_pct": 64.3,
     "multiple3_stats": [
       {
         "count": 0,
@@ -5344,29 +5351,29 @@
       {
         "count": 1,
         "draws": 13,
-        "pct": 31.7,
-        "value": 0.317
+        "pct": 31.0,
+        "value": 0.31
       },
       {
         "count": 2,
         "draws": 15,
-        "pct": 36.6,
-        "value": 0.366
+        "pct": 35.7,
+        "value": 0.357
       },
       {
         "count": 3,
         "draws": 11,
-        "pct": 26.8,
-        "value": 0.268
+        "pct": 26.2,
+        "value": 0.262
       },
       {
         "count": 4,
-        "draws": 1,
-        "pct": 2.4,
-        "value": 0.024
+        "draws": 2,
+        "pct": 4.8,
+        "value": 0.048
       }
     ],
-    "duplicate_units_pct": 70.7,
+    "duplicate_units_pct": 71.4,
     "top_pairs": [
       {
         "rank": 1,
@@ -5375,7 +5382,7 @@
           40
         ],
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
         "rank": 2,
@@ -5384,7 +5391,7 @@
           40
         ],
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
         "rank": 3,
@@ -5393,7 +5400,7 @@
           25
         ],
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
         "rank": 4,
@@ -5402,7 +5409,7 @@
           6
         ],
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
         "rank": 5,
@@ -5411,7 +5418,7 @@
           40
         ],
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
         "rank": 6,
@@ -5420,7 +5427,7 @@
           39
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "rank": 7,
@@ -5429,7 +5436,7 @@
           14
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "rank": 8,
@@ -5438,7 +5445,7 @@
           34
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "rank": 9,
@@ -5447,7 +5454,7 @@
           24
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "rank": 10,
@@ -5456,7 +5463,7 @@
           17
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       }
     ]
   },
