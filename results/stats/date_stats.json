@@ -8185,38 +8185,38 @@
   },
   "19": {
     "has_data": true,
-    "total_draws": 41,
-    "latest_draw_no": 1242,
+    "total_draws": 42,
+    "latest_draw_no": 1255,
     "top6": [
       {
         "number": 20,
         "count": 10,
-        "pct": 24.4
+        "pct": 23.8
       },
       {
         "number": 4,
-        "count": 8,
-        "pct": 19.5
+        "count": 9,
+        "pct": 21.4
+      },
+      {
+        "number": 14,
+        "count": 9,
+        "pct": 21.4
+      },
+      {
+        "number": 23,
+        "count": 9,
+        "pct": 21.4
       },
       {
         "number": 8,
         "count": 8,
-        "pct": 19.5
+        "pct": 19.0
       },
       {
         "number": 10,
         "count": 8,
-        "pct": 19.5
-      },
-      {
-        "number": 14,
-        "count": 8,
-        "pct": 19.5
-      },
-      {
-        "number": 23,
-        "count": 8,
-        "pct": 19.5
+        "pct": 19.0
       }
     ],
     "bottom6": [
@@ -8228,27 +8228,27 @@
       {
         "number": 40,
         "count": 2,
-        "pct": 4.9
+        "pct": 4.8
       },
       {
         "number": 9,
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "number": 36,
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "number": 3,
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
         "number": 12,
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       }
     ],
     "odd_stats": [
@@ -8256,36 +8256,36 @@
         "pattern": "3:3",
         "odd": 3,
         "even": 3,
-        "count": 12,
-        "pct": 29.3
+        "count": 13,
+        "pct": 31.0
       },
       {
         "pattern": "2:4",
         "odd": 2,
         "even": 4,
         "count": 12,
-        "pct": 29.3
+        "pct": 28.6
       },
       {
         "pattern": "4:2",
         "odd": 4,
         "even": 2,
         "count": 9,
-        "pct": 22.0
+        "pct": 21.4
       },
       {
         "pattern": "5:1",
         "odd": 5,
         "even": 1,
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
         "pattern": "1:5",
         "odd": 1,
         "even": 5,
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "pattern": "6:0",
@@ -8300,66 +8300,66 @@
         "pattern": "3:3",
         "low": 3,
         "high": 3,
-        "count": 13,
-        "pct": 31.7
+        "count": 14,
+        "pct": 33.3
       },
       {
         "pattern": "2:4",
         "low": 2,
         "high": 4,
         "count": 10,
-        "pct": 24.4
+        "pct": 23.8
       },
       {
         "pattern": "4:2",
         "low": 4,
         "high": 2,
         "count": 9,
-        "pct": 22.0
+        "pct": 21.4
       },
       {
         "pattern": "1:5",
         "low": 1,
         "high": 5,
         "count": 5,
-        "pct": 12.2
+        "pct": 11.9
       },
       {
         "pattern": "5:1",
         "low": 5,
         "high": 1,
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       }
     ],
     "range_stats": [
       {
         "range": "1~9",
-        "count": 49,
-        "pct": 19.9
+        "count": 50,
+        "pct": 19.8
       },
       {
         "range": "10~19",
-        "count": 50,
-        "pct": 20.3
+        "count": 52,
+        "pct": 20.6
       },
       {
         "range": "20~29",
-        "count": 52,
-        "pct": 21.1
+        "count": 53,
+        "pct": 21.0
       },
       {
         "range": "30~39",
-        "count": 48,
-        "pct": 19.5
+        "count": 49,
+        "pct": 19.4
       },
       {
         "range": "40~45",
-        "count": 47,
-        "pct": 19.1
+        "count": 48,
+        "pct": 19.0
       }
     ],
-    "avg_sum": 135.6,
+    "avg_sum": 135.5,
     "sum_stats": [
       {
         "range": "1~80",
@@ -8370,43 +8370,43 @@
       {
         "range": "81~100",
         "count": 5,
-        "pct": 12.2,
-        "value": 0.122
+        "pct": 11.9,
+        "value": 0.119
       },
       {
         "range": "101~120",
         "count": 8,
-        "pct": 19.5,
-        "value": 0.195
+        "pct": 19.0,
+        "value": 0.19
       },
       {
         "range": "121~140",
-        "count": 8,
-        "pct": 19.5,
-        "value": 0.195
+        "count": 9,
+        "pct": 21.4,
+        "value": 0.214
       },
       {
         "range": "141~160",
         "count": 9,
-        "pct": 22.0,
-        "value": 0.22
+        "pct": 21.4,
+        "value": 0.214
       },
       {
         "range": "161~175",
         "count": 10,
-        "pct": 24.4,
-        "value": 0.244
+        "pct": 23.8,
+        "value": 0.238
       }
     ],
     "avg_tens_sum": 11.0,
     "avg_units_sum": 25.3,
-    "avg_ac": 7.9,
+    "avg_ac": 8.0,
     "ac_stats": [
       {
         "ac": 4,
         "count": 2,
-        "pct": 4.9,
-        "value": 0.049
+        "pct": 4.8,
+        "value": 0.048
       },
       {
         "ac": 5,
@@ -8417,179 +8417,179 @@
       {
         "ac": 6,
         "count": 2,
-        "pct": 4.9,
-        "value": 0.049
+        "pct": 4.8,
+        "value": 0.048
       },
       {
         "ac": 7,
         "count": 8,
-        "pct": 19.5,
-        "value": 0.195
+        "pct": 19.0,
+        "value": 0.19
       },
       {
         "ac": 8,
         "count": 14,
-        "pct": 34.1,
-        "value": 0.341
+        "pct": 33.3,
+        "value": 0.333
       },
       {
         "ac": 9,
         "count": 8,
-        "pct": 19.5,
-        "value": 0.195
+        "pct": 19.0,
+        "value": 0.19
       },
       {
         "ac": 10,
-        "count": 6,
-        "pct": 14.6,
-        "value": 0.146
+        "count": 7,
+        "pct": 16.7,
+        "value": 0.167
       }
     ],
     "prime_stats": [
       {
         "count": 0,
         "draws": 4,
-        "pct": 9.8,
-        "value": 0.098
+        "pct": 9.5,
+        "value": 0.095
       },
       {
         "count": 1,
         "draws": 10,
-        "pct": 24.4,
-        "value": 0.244
+        "pct": 23.8,
+        "value": 0.238
       },
       {
         "count": 2,
-        "draws": 16,
-        "pct": 39.0,
-        "value": 0.39
+        "draws": 17,
+        "pct": 40.5,
+        "value": 0.405
       },
       {
         "count": 3,
         "draws": 9,
-        "pct": 22.0,
-        "value": 0.22
+        "pct": 21.4,
+        "value": 0.214
       },
       {
         "count": 4,
         "draws": 2,
-        "pct": 4.9,
-        "value": 0.049
+        "pct": 4.8,
+        "value": 0.048
       }
     ],
     "color_stats": [
       {
         "color": "노랑(1~10)",
-        "total": 57,
-        "avg": 1.39
+        "total": 58,
+        "avg": 1.38
       },
       {
         "color": "파랑(11~20)",
-        "total": 57,
-        "avg": 1.39
+        "total": 59,
+        "avg": 1.4
       },
       {
         "color": "빨강(21~30)",
-        "total": 56,
-        "avg": 1.37
+        "total": 57,
+        "avg": 1.36
       },
       {
         "color": "회색(31~40)",
-        "total": 49,
-        "avg": 1.2
+        "total": 50,
+        "avg": 1.19
       },
       {
         "color": "초록(41~45)",
-        "total": 27,
-        "avg": 0.66
+        "total": 28,
+        "avg": 0.67
       }
     ],
     "avg_max_gap": 14.0,
-    "consecutive_pct": 39.0,
+    "consecutive_pct": 38.1,
     "multiple3_stats": [
       {
         "count": 0,
         "draws": 4,
-        "pct": 9.8,
-        "value": 0.098
+        "pct": 9.5,
+        "value": 0.095
       },
       {
         "count": 1,
-        "draws": 13,
-        "pct": 31.7,
-        "value": 0.317
+        "draws": 14,
+        "pct": 33.3,
+        "value": 0.333
       },
       {
         "count": 2,
         "draws": 12,
-        "pct": 29.3,
-        "value": 0.293
+        "pct": 28.6,
+        "value": 0.286
       },
       {
         "count": 3,
         "draws": 8,
-        "pct": 19.5,
-        "value": 0.195
+        "pct": 19.0,
+        "value": 0.19
       },
       {
         "count": 4,
         "draws": 2,
-        "pct": 4.9,
-        "value": 0.049
+        "pct": 4.8,
+        "value": 0.048
       },
       {
         "count": 5,
         "draws": 2,
-        "pct": 4.9,
-        "value": 0.049
+        "pct": 4.8,
+        "value": 0.048
       }
     ],
-    "duplicate_units_pct": 73.2,
+    "duplicate_units_pct": 73.8,
     "top_pairs": [
       {
         "rank": 1,
+        "numbers": [
+          14,
+          23
+        ],
+        "count": 4,
+        "pct": 9.5
+      },
+      {
+        "rank": 2,
         "numbers": [
           20,
           33
         ],
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
-        "rank": 2,
+        "rank": 3,
         "numbers": [
           13,
           28
         ],
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
-        "rank": 3,
+        "rank": 4,
         "numbers": [
           15,
           43
         ],
         "count": 4,
-        "pct": 9.8
+        "pct": 9.5
       },
       {
-        "rank": 4,
+        "rank": 5,
         "numbers": [
           10,
           18
         ],
         "count": 3,
-        "pct": 7.3
-      },
-      {
-        "rank": 5,
-        "numbers": [
-          14,
-          23
-        ],
-        "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "rank": 6,
@@ -8598,7 +8598,7 @@
           20
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "rank": 7,
@@ -8607,7 +8607,7 @@
           32
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "rank": 8,
@@ -8616,7 +8616,7 @@
           41
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "rank": 9,
@@ -8625,7 +8625,7 @@
           33
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       },
       {
         "rank": 10,
@@ -8634,7 +8634,7 @@
           41
         ],
         "count": 3,
-        "pct": 7.3
+        "pct": 7.1
       }
     ]
   },

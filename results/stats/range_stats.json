@@ -1,42 +1,44 @@
 {
-  "generated_at": "2026-12-12",
-  "total_rounds": 1254,
+  "generated_at": "2026-12-19",
+  "total_rounds": 1255,
   "latest_round": {
-    "draw_no": 1254,
+    "draw_no": 1255,
     "distribution": [
       {
         "range": "1~10",
-        "numbers": [],
-        "count": 0
+        "numbers": [
+          4
+        ],
+        "count": 1
       },
       {
         "range": "11~20",
-        "numbers": [],
-        "count": 0
+        "numbers": [
+          14,
+          16
+        ],
+        "count": 2
       },
       {
         "range": "21~30",
         "numbers": [
-          24
+          23
         ],
         "count": 1
       },
       {
         "range": "31~40",
         "numbers": [
-          33,
-          36,
-          39
+          31
         ],
-        "count": 3
+        "count": 1
       },
       {
         "range": "41~45",
         "numbers": [
-          41,
-          43
+          45
         ],
-        "count": 2
+        "count": 1
       }
     ]
   },
@@ -44,54 +46,58 @@
     {
       "label": "2개월",
       "round_count": 9,
-      "top_range": "21~30",
-      "top_range_count": 16,
+      "top_range": "11~20",
+      "top_range_count": 15,
       "bottom_range": "1~10",
-      "bottom_range_count": 6,
-      "avg_text": "회차당 평균 1.8개 번호가 21~30 구간에서 나왔어요",
-      "cold_range": "1~10",
-      "cold_rounds": 1,
+      "bottom_range_count": 7,
+      "avg_text": "회차당 평균 1.7개 번호가 11~20 구간에서 나왔어요",
+      "cold_range": null,
+      "cold_rounds": 0,
       "prev_period_diff": {
-        "range": "21~30",
-        "diff": 4
+        "range": "11~20",
+        "diff": 1
       },
       "streak": {
-        "range": "31~40",
+        "range": "11~20",
         "count": 1
       },
       "ranges": [
         {
           "range": "1~10",
-          "count": 6,
-          "pct": 11.1,
-          "value": 0.375
+          "count": 7,
+          "pct": 13.0,
+          "value": 0.4667
         },
         {
           "range": "11~20",
-          "count": 14,
-          "pct": 25.9,
-          "value": 0.875
-        },
-        {
-          "range": "21~30",
-          "count": 16,
-          "pct": 29.6,
+          "count": 15,
+          "pct": 27.8,
           "value": 1.0
         },
         {
+          "range": "21~30",
+          "count": 12,
+          "pct": 22.2,
+          "value": 0.8
+        },
+        {
           "range": "31~40",
-          "count": 10,
-          "pct": 18.5,
-          "value": 0.625
+          "count": 11,
+          "pct": 20.4,
+          "value": 0.7333
         },
         {
           "range": "41~45",
-          "count": 8,
-          "pct": 14.8,
-          "value": 0.5
+          "count": 9,
+          "pct": 16.7,
+          "value": 0.6
         }
       ],
       "recent_5": [
+        {
+          "round": 1255,
+          "top_range": "11~20"
+        },
         {
           "round": 1254,
           "top_range": "31~40"
@@ -107,10 +113,6 @@
         {
           "round": 1251,
           "top_range": "11~20"
-        },
-        {
-          "round": 1250,
-          "top_range": "21~30"
         }
       ]
     },
@@ -122,22 +124,22 @@
       "bottom_range": "41~45",
       "bottom_range_count": 19,
       "avg_text": "회차당 평균 1.7개 번호가 11~20 구간에서 나왔어요",
-      "cold_range": "1~10",
-      "cold_rounds": 1,
+      "cold_range": null,
+      "cold_rounds": 0,
       "prev_period_diff": {
         "range": "11~20",
-        "diff": 7
+        "diff": 6
       },
       "streak": {
-        "range": "31~40",
+        "range": "11~20",
         "count": 1
       },
       "ranges": [
         {
           "range": "1~10",
-          "count": 25,
-          "pct": 16.0,
-          "value": 0.5682
+          "count": 26,
+          "pct": 16.7,
+          "value": 0.5909
         },
         {
           "range": "11~20",
@@ -153,9 +155,9 @@
         },
         {
           "range": "31~40",
-          "count": 36,
-          "pct": 23.1,
-          "value": 0.8182
+          "count": 35,
+          "pct": 22.4,
+          "value": 0.7955
         },
         {
           "range": "41~45",
@@ -166,6 +168,10 @@
       ],
       "recent_5": [
         {
+          "round": 1255,
+          "top_range": "11~20"
+        },
+        {
           "round": 1254,
           "top_range": "31~40"
         },
@@ -180,10 +186,6 @@
         {
           "round": 1251,
           "top_range": "11~20"
-        },
-        {
-          "round": 1250,
-          "top_range": "21~30"
         }
       ]
     },
@@ -191,53 +193,57 @@
       "label": "1년",
       "round_count": 52,
       "top_range": "11~20",
-      "top_range_count": 75,
+      "top_range_count": 76,
       "bottom_range": "41~45",
-      "bottom_range_count": 40,
-      "avg_text": "회차당 평균 1.4개 번호가 11~20 구간에서 나왔어요",
-      "cold_range": "1~10",
-      "cold_rounds": 1,
+      "bottom_range_count": 41,
+      "avg_text": "회차당 평균 1.5개 번호가 11~20 구간에서 나왔어요",
+      "cold_range": null,
+      "cold_rounds": 0,
       "prev_period_diff": {
         "range": "11~20",
-        "diff": 5
+        "diff": 6
       },
       "streak": {
-        "range": "31~40",
+        "range": "11~20",
         "count": 1
       },
       "ranges": [
         {
           "range": "1~10",
-          "count": 58,
-          "pct": 18.6,
-          "value": 0.7733
+          "count": 57,
+          "pct": 18.3,
+          "value": 0.75
         },
         {
           "range": "11~20",
-          "count": 75,
-          "pct": 24.0,
+          "count": 76,
+          "pct": 24.4,
           "value": 1.0
         },
         {
           "range": "21~30",
           "count": 72,
           "pct": 23.1,
-          "value": 0.96
+          "value": 0.9474
         },
         {
           "range": "31~40",
-          "count": 67,
-          "pct": 21.5,
-          "value": 0.8933
+          "count": 66,
+          "pct": 21.2,
+          "value": 0.8684
         },
         {
           "range": "41~45",
-          "count": 40,
-          "pct": 12.8,
-          "value": 0.5333
+          "count": 41,
+          "pct": 13.1,
+          "value": 0.5395
         }
       ],
       "recent_5": [
+        {
+          "round": 1255,
+          "top_range": "11~20"
+        },
         {
           "round": 1254,
           "top_range": "31~40"
@@ -253,10 +259,6 @@
         {
           "round": 1251,
           "top_range": "11~20"
-        },
-        {
-          "round": 1250,
-          "top_range": "21~30"
         }
       ]
     },
@@ -264,53 +266,57 @@
       "label": "3년",
       "round_count": 155,
       "top_range": "11~20",
-      "top_range_count": 220,
+      "top_range_count": 221,
       "bottom_range": "41~45",
       "bottom_range_count": 90,
       "avg_text": "회차당 평균 1.4개 번호가 11~20 구간에서 나왔어요",
-      "cold_range": "1~10",
-      "cold_rounds": 1,
+      "cold_range": null,
+      "cold_rounds": 0,
       "prev_period_diff": {
         "range": "1~10",
         "diff": 3
       },
       "streak": {
-        "range": "31~40",
+        "range": "11~20",
         "count": 1
       },
       "ranges": [
         {
           "range": "1~10",
-          "count": 197,
-          "pct": 21.2,
-          "value": 0.8955
+          "count": 198,
+          "pct": 21.3,
+          "value": 0.8959
         },
         {
           "range": "11~20",
-          "count": 220,
-          "pct": 23.7,
+          "count": 221,
+          "pct": 23.8,
           "value": 1.0
         },
         {
           "range": "21~30",
-          "count": 207,
-          "pct": 22.3,
-          "value": 0.9409
+          "count": 205,
+          "pct": 22.0,
+          "value": 0.9276
         },
         {
           "range": "31~40",
           "count": 216,
           "pct": 23.2,
-          "value": 0.9818
+          "value": 0.9774
         },
         {
           "range": "41~45",
           "count": 90,
           "pct": 9.7,
-          "value": 0.4091
+          "value": 0.4072
         }
       ],
       "recent_5": [
+        {
+          "round": 1255,
+          "top_range": "11~20"
+        },
         {
           "round": 1254,
           "top_range": "31~40"
@@ -326,10 +332,6 @@
         {
           "round": 1251,
           "top_range": "11~20"
-        },
-        {
-          "round": 1250,
-          "top_range": "21~30"
         }
       ]
     },
@@ -337,53 +339,57 @@
       "label": "10년",
       "round_count": 515,
       "top_range": "11~20",
-      "top_range_count": 733,
+      "top_range_count": 732,
       "bottom_range": "41~45",
-      "bottom_range_count": 346,
+      "bottom_range_count": 347,
       "avg_text": "회차당 평균 1.4개 번호가 11~20 구간에서 나왔어요",
-      "cold_range": "1~10",
-      "cold_rounds": 1,
+      "cold_range": null,
+      "cold_rounds": 0,
       "prev_period_diff": {
         "range": "1~10",
-        "diff": -9
+        "diff": -10
       },
       "streak": {
-        "range": "31~40",
+        "range": "11~20",
         "count": 1
       },
       "ranges": [
         {
           "range": "1~10",
-          "count": 636,
-          "pct": 20.6,
-          "value": 0.8677
+          "count": 634,
+          "pct": 20.5,
+          "value": 0.8661
         },
         {
           "range": "11~20",
-          "count": 733,
+          "count": 732,
           "pct": 23.7,
           "value": 1.0
         },
         {
           "range": "21~30",
-          "count": 676,
+          "count": 677,
           "pct": 21.9,
-          "value": 0.9222
+          "value": 0.9249
         },
         {
           "range": "31~40",
-          "count": 699,
-          "pct": 22.6,
-          "value": 0.9536
+          "count": 700,
+          "pct": 22.7,
+          "value": 0.9563
         },
         {
           "range": "41~45",
-          "count": 346,
+          "count": 347,
           "pct": 11.2,
-          "value": 0.472
+          "value": 0.474
         }
       ],
       "recent_5": [
+        {
+          "round": 1255,
+          "top_range": "11~20"
+        },
         {
           "round": 1254,
           "top_range": "31~40"
@@ -399,10 +405,6 @@
         {
           "round": 1251,
           "top_range": "11~20"
-        },
-        {
-          "round": 1250,
-          "top_range": "21~30"
         }
       ]
     }
