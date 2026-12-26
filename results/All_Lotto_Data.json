@@ -50691,5 +50691,47 @@
       "semi_auto": 0
     },
     "machine_no": "업데이트 예정"
+  },
+  {
+    "draw_no": 1256,
+    "numbers": [
+      9,
+      10,
+      15,
+      21,
+      23,
+      40
+    ],
+    "bonus_no": 28,
+    "date": "2026-12-26T00:00:00Z",
+    "total_sales_amount": 123779558000,
+    "divisions": [
+      {
+        "prize": 2011547200,
+        "winners": 15
+      },
+      {
+        "prize": 66169316,
+        "winners": 76
+      },
+      {
+        "prize": 1687540,
+        "winners": 2980
+      },
+      {
+        "prize": 50000,
+        "winners": 160184
+      },
+      {
+        "prize": 5000,
+        "winners": 2729927
+      }
+    ],
+    "winners_combination": {
+      "auto": 12,
+      "manual": 2,
+      "semi_auto": 1
+    },
+    "machine_no": "업데이트 예정"
   }
 ]
